@@ -1,6 +1,6 @@
 # Ipsum Lorem is All You Need
 
-This repository contains the implementation for the paper "Ipsum Lorem is All You Need".
+This repository contains the implementation for the paper "Ipsum Lorem is All You Need" accepted to COML 2026 - Conference on Machine Learning.
 
 ## Overview
 
@@ -70,11 +70,11 @@ python src/training/compare.py --baseline bert-base --our-model ipsum-lorem
 ## Citation
 
 ```bibtex
-@inproceedings{smith2025ipsum,
+@inproceedings{smith2026ipsum,
   title={Ipsum Lorem is All You Need},
   author={Smith, John and others},
-  booktitle={Under review at COML 2025 - Conference on Machine Learning},
-  year={2025}
+  booktitle={Proceedings of the Conference on Machine Learning (COML 2026)},
+  year={2026}
 }
 ```
 
